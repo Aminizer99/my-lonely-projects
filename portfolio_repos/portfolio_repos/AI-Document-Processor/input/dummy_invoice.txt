@@ -1,0 +1,12 @@
+INVOICE #99102
+Date: 2026-07-15
+From: TechCorp IT Supplies
+To: ACME Industries
+
+Items:
+1x Mechanical Keyboard - $150
+1x Wireless Mouse - $80
+2x 4K Monitor - $600
+
+Total Due: $830.00
+Please pay within 30 days.
