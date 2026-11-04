@@ -60,7 +60,7 @@ Architected native shop-floor execution cockpits on **SAP S/4HANA NetWeaver Busi
 - **Paint Mixing Centre Automation (`ZBSP_COLOR_MIX`):** Automated paint mixing operations for active ZPGF production orders, implementing dynamic BOM explosion via `CS_BOM_EXPL_MAT_V2`, furniture surface coating calculations, flexible batch sizing from 25 kg to 200 kg, and weight input validation within ±2.0% tolerance.
 - **NetWeaver Performance Engineering:** Implemented ABAP view partitioning and sub-millisecond SAP Shared Memory INDX buffering, replacing 1,200 hidden DOM nodes with an on-demand JavaScript Card Builder to slash HTTP payload from 2.55 MB to < 300 KB.
 
-> *Proprietary enterprise source code, plant identifiers, and business data are protected under NDA. Interactive UI previews and technical architecture details are available on my [Interactive Portfolio](https://muhammad-amin-porto.netlify.app/).*
+> *Proprietary enterprise source code, plant identifiers, and business data are protected under NDA. Interactive UI previews and technical architecture details are available on my [Interactive Portfolio]([https://muhammad-amin-porto.netlify.app/](https://m-amin-hidayatullah.netlify.app/)).*
 
 ---
 
